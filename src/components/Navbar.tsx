@@ -29,7 +29,7 @@ export default function Navbar() {
                     <LanguageSwitch />
 
                     <a
-                        href="/Cesar_Meza_CV_EN.pdf"
+                        href="/Cesar_Meza_CV_ES.pdf"
                         target="_blank"
                         className="hover:text-zinc-100 transition"
                     >
