@@ -10,9 +10,9 @@ export default function Experience() {
       <h2 className="section-title">{lang === "en" ? "Experience" : "Experiencia"}</h2>
 
       {content.experience.map((job) => (
-        <div key={job.company} className="mt-8">
+        <div key={job.company[lang]} className="mt-8">
           <h3 className="font-semibold">
-            {job.role[lang]} — {job.company}
+            {job.role[lang]} — {job.company[lang]}
           </h3>
           <p className="text-sm text-zinc-500">{job.period[lang]}</p>
 
