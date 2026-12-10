@@ -149,7 +149,7 @@ export const content = {
         en: "Web-based strength training application. You select muscle groups and equipment; it generates a routine and guides you through it. It tracks your history and displays your progress using charts for frequency, volume, and strength per exercise.",
         es: "Aplicación web de entrenamiento de fuerza. Eliges grupos musculares y equipo, genera una rutina y te guía. Guarda tu historial y muestra tu progreso con gráficas de frecuencia, volumen y fuerza por ejercicio.",
       },
-      image: "/projects/Trazo-Fit.png",
+      image: "/projects/Trazo-Fit.PNG",
       imageAlt: "Trazo Fit preview",
       bullets: {
         en: [
