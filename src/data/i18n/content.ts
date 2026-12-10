@@ -1,8 +1,8 @@
 export const content = {
   hero: {
     title: {
-      en: "Hi, I'm Cesar Eduardo Meza.",
-      es: "Hola, soy Cesar Eduardo Meza.",
+      en: "Hi, I'm Cesar Eduardo Meza Avila.",
+      es: "Hola, soy Cesar Eduardo Meza Avila.",
     },
     subtitle: {
       en: "Full Stack developer. I own the whole stack — from the database to the interface.",
@@ -35,20 +35,26 @@ export const content = {
       "Tailwind",
       "Bootstrap",
     ],
-    databases: ["SQL Server", "MySQL", "MongoDB", "Firebase"],
-    tools: ["Git", "GitHub", "Docker"],
+    databases: ["SQL Server", "MySQL", "PostgreSQL", "MongoDB", "Firebase"],
+    tools: ["Git", "GitHub", "Docker", "Vercel"],
     uiux: {
       en: ["Figma", "Responsive Design", "Design-to-Code"],
       es: ["Figma", "Diseño Responsivo", "Diseño a código"],
     },
     ai: {
       en: [
-        "Integrating AI into workflow (Claude, Cursor)",
-        "AI-assisted automation",
+        "Claude Code",
+        "Model Context Protocol (MCP)",
+        "Agent Skills",
+        "Spec-Driven Development (SDD)",
+        "Prompt Engineering",
       ],
       es: [
-        "Integración de IA en flujo de trabajo (Claude, Cursor)",
-        "Automatización asistida por IA",
+        "Claude Code",
+        "Model Context Protocol (MCP)",
+        "Agent Skills",
+        "Spec-Driven Development (SDD)",
+        "Prompt Engineering",
       ],
     },
   },
